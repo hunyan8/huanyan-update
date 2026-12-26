@@ -1,1 +1,1 @@
-{"ios":{"ver": "1.4", "build": "5", "notes": "新增「屏幕」页：手机上直接看电脑画面打游戏，画质帧率可调，键位自己摆", "url": "https://github.com/hunyan8/huanyan-phone/releases"},"pc":{"ver":"1.7.0","notes":"docs: 说明书补 v1.7 截取片段与 ffmpeg 说明","url":"https://github.com/hunyan8/huanyan-box/releases"}}
+{"ios":{"ver": "1.4", "build": "5", "notes": "新增「屏幕」页：手机上直接看电脑画面打游戏，画质帧率可调，键位自己摆", "url": "https://github.com/hunyan8/huanyan-phone/releases"},"pc":{"ver":"1.7.0","notes":"fix: 截取页 0 秒写 0:00，不再显示时长未知的占位符","url":"https://github.com/hunyan8/huanyan-box/releases"}}
