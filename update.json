@@ -1,1 +1,13 @@
-{"ios":{"ver": "1.8", "build": "9", "notes": "横屏四个快捷键和工具列挪进左右黑边，画面不压；左边黑边一排：拍照录像模式 / 拍照 / 录屏，拍照录屏只存画面不带黑边，存相册；虚拟鼠标在拍照录像模式下也隐藏；帧率封顶 90", "url": "https://4ms374qmt177a.doubao.link/app/app_17mpzdkwayg"},"pc":{"ver":"1.9.0","notes":"电脑端 1.9.0：新增隐私屏（黑屏/相册图/关显示器），采集看不见遮挡层","url":"https://4ms374qmt177a.doubao.link/app/app_17mpzdkwayg"}}
+{
+  "ios": {
+    "ver": "1.9",
+    "build": "10",
+    "notes": "底栏四个标签横屏搬进左黑边；拍照录像模式修好进出与拍照/录屏；录屏不再闪退；新增隐私屏（黑屏/相册图/关显示器）",
+    "url": "https://4ms374qmt177a.doubao.link/app/app_17mpzdkwayg"
+  },
+  "pc": {
+    "ver": "1.9.0",
+    "notes": "新增隐私屏：黑屏 / 手机相册图 / 直接关显示器，遮挡层对采集隐身，手机照旧看桌面",
+    "url": "https://4ms374qmt177a.doubao.link/app/app_17mpzdkwayg"
+  }
+}
