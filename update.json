@@ -1,1 +1,1 @@
-{"ios":{"ver":"1.4","build":"5","notes":"fix: Combine 导入 + 选键列表下标","url":"https://github.com/hunyan8/huanyan-phone/releases"},"pc":{"ver": "1.5.0", "notes": "电脑端 1.5：免扫码直连 · 二维码进概览 · 传输记录可打开 · 关于页自动查新版", "url": "https://github.com/hunyan8/huanyan-box/releases"}}
+{"ios":{"ver": "1.4", "build": "5", "notes": "fix: Combine 导入 + 选键列表下标", "url": "https://github.com/hunyan8/huanyan-phone/releases"},"pc":{"ver":"1.6.0","notes":"chore: Cargo.lock 同步 1.6.0","url":"https://github.com/hunyan8/huanyan-box/releases"}}
