@@ -1,1 +1,1 @@
-{"ios":{"ver": "1.5", "build": "6", "notes": "ci: 更新链接指向豆包更新页", "url": "https://4ms374qmt177a.doubao.link/app/app_17mpzdkwayg"},"pc":{"ver":"1.7.0","notes":"ci: 更新链接指向豆包更新页","url":"https://4ms374qmt177a.doubao.link/app/app_17mpzdkwayg"}}
+{"ios":{"ver":"1.5","build":"6","notes":"选文件更稳：文件夹、iCloud 没下完、读不到大小的文件都会直说原因","url":"https://4ms374qmt177a.doubao.link/app/app_17mpzdkwayg"},"pc":{"ver":"1.7.0","notes":"新增截取片段（快速切流 / 帧级精确）；修复视频页 ffmpeg 缺 DLL 报 -1073741515","url":"https://4ms374qmt177a.doubao.link/app/app_17mpzdkwayg"}}
