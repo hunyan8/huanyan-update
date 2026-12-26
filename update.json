@@ -1,1 +1,1 @@
-{"pc":{"ver":"1.5.0","url":"https://github.com/hunyan8/huanyan-box/releases","notes":"手机直连免扫码 · 二维码进概览 · 传输记录可打开 · 联网查新版"},"ios":{"ver":"1.2","notes":"自动发现免扫码直连 · 相册发送修复 · 键盘可收 · 二维码挪到电脑概览","url":"https://github.com/hunyan8/huanyan-phone/releases","build":"3"}}
+{"ios":{"ver": "1.2", "notes": "自动发现免扫码直连 · 相册发送修复 · 键盘可收 · 二维码挪到电脑概览", "url": "https://github.com/hunyan8/huanyan-phone/releases", "build": "3"},"pc":{"ver":"1.5.0","notes":"chore: 同步 Cargo.lock","url":"https://github.com/hunyan8/huanyan-box/releases"}}
