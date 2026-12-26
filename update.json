@@ -1,1 +1,1 @@
-{"ios":{"ver": "1.4", "build": "5", "notes": "fix: Combine 导入 + 选键列表下标", "url": "https://github.com/hunyan8/huanyan-phone/releases"},"pc":{"ver":"1.6.0","notes":"chore: Cargo.lock 同步 1.6.0","url":"https://github.com/hunyan8/huanyan-box/releases"}}
+{"ios":{"ver": "1.4", "build": "5", "notes": "fix: Combine 导入 + 选键列表下标", "url": "https://github.com/hunyan8/huanyan-phone/releases"},"pc":{"ver":"1.6.0","notes":"fix: 串流页状态行不再撑满卡片","url":"https://github.com/hunyan8/huanyan-box/releases"}}
