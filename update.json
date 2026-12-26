@@ -1,1 +1,1 @@
-{"ios":{"ver": "1.6", "build": "7", "notes": "手机端 1.6：屏幕页默认按「适应」显示整块桌面，填充可一键切", "url": "https://4ms374qmt177a.doubao.link/app/app_17mpzdkwayg"},"pc":{"ver":"1.8.0","notes":"电脑端 1.8.1：屏幕触控改用 SetCursorPos 按主屏像素落点，虚拟显示器存在时不再整体偏移","url":"https://4ms374qmt177a.doubao.link/app/app_17mpzdkwayg"}}
+{"ios":{"notes":"屏幕页照 UU 远程重做：底部控制面板、屏幕触控 / 鼠标指针、手指能拖的虚拟鼠标、三档场景","url":"https://4ms374qmt177a.doubao.link/app/app_17mpzdkwayg","ver":"1.6","build":"7"},"pc":{"notes":"串流改走独立视频口，延迟不再越攒越高：三档场景 + 堵了丢帧对齐关键帧 + 手机绝对触控","url":"https://4ms374qmt177a.doubao.link/app/app_17mpzdkwayg","ver":"1.8.0"}}
