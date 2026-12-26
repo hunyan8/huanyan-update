@@ -1,13 +1,1 @@
-{
-  "ios": {
-    "ver": "1.9",
-    "build": "10",
-    "notes": "底栏四个标签横屏搬进左黑边；拍照录像模式修好进出与拍照/录屏；录屏不再闪退；新增隐私屏（黑屏/相册图/关显示器）",
-    "url": "https://4ms374qmt177a.doubao.link/app/app_17mpzdkwayg"
-  },
-  "pc": {
-    "ver": "1.9.0",
-    "notes": "新增隐私屏：黑屏 / 手机相册图 / 直接关显示器，遮挡层对采集隐身，手机照旧看桌面",
-    "url": "https://4ms374qmt177a.doubao.link/app/app_17mpzdkwayg"
-  }
-}
+{"ios":{"ver":"1.10","build":"11","notes":"1.10：黑边只留四个标签+拍照录像三颗键，去掉按键映射，画面支持双指缩放","url":"https://4ms374qmt177a.doubao.link/app/app_17mpzdkwayg"},"pc":{"ver": "1.9.0", "notes": "新增隐私屏：黑屏 / 手机相册图 / 直接关显示器，遮挡层对采集隐身，手机照旧看桌面", "url": "https://4ms374qmt177a.doubao.link/app/app_17mpzdkwayg"}}
