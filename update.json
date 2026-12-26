@@ -1,1 +1,1 @@
-{"ios":{"ver":"1.8","build":"9","notes":"手机端 1.8：横屏按钮挪到左右黑边、内置拍照和录屏只存画面、帧率封顶 90","url":"https://4ms374qmt177a.doubao.link/app/app_17mpzdkwayg"},"pc":{"ver": "1.8.0", "notes": "串流改走独立视频口，延迟不再越攒越高：三档场景 + 堵了丢帧对齐关键帧 + 手机绝对触控", "url": "https://4ms374qmt177a.doubao.link/app/app_17mpzdkwayg"}}
+{"ios":{"ver": "1.8", "build": "9", "notes": "手机端 1.8：横屏按钮挪到左右黑边、内置拍照和录屏只存画面、帧率封顶 90", "url": "https://4ms374qmt177a.doubao.link/app/app_17mpzdkwayg"},"pc":{"ver":"1.8.1","notes":"电脑端 1.8.1：帧率封顶 90，微调里去掉 120 档","url":"https://4ms374qmt177a.doubao.link/app/app_17mpzdkwayg"}}
