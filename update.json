@@ -1,1 +1,13 @@
-{"ios":{"ver": "1.4", "build": "5", "notes": "fix: Combine 导入 + 选键列表下标", "url": "https://github.com/hunyan8/huanyan-phone/releases"},"pc":{"ver":"1.6.0","notes":"feat: 手机重连自动接管上一路并掐掉旧 ffmpeg","url":"https://github.com/hunyan8/huanyan-box/releases"}}
+{
+  "ios": {
+    "ver": "1.4",
+    "build": "5",
+    "notes": "新增「屏幕」页：手机上直接看电脑画面打游戏，画质帧率可调，键位自己摆",
+    "url": "https://github.com/hunyan8/huanyan-phone/releases"
+  },
+  "pc": {
+    "ver": "1.6.0",
+    "notes": "新增「屏幕串流」：桌面复制抓屏 + 显卡硬件编码，手机端硬解，自带键位映射；手机重连自动接管",
+    "url": "https://github.com/hunyan8/huanyan-box/releases"
+  }
+}
